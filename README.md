@@ -20,14 +20,29 @@ Play here: [https://fishao.site](https://fishao.site)
 
 ---
 
-## Custom Outfits & Masks
+## New Clothes, Shirts, Shoes & Masks
+
+Over 45 new custom items built in 8-direction 4x HD WebP sheets with multiple colorways, unlocked by level in the shop or dropped from Golden Fishboxes.
 
 ![FISHAO Custom Outfits and Masks](assets/outfits-showcase.png)
 
-- 8-direction 4x HD spritesheets compressed in WebP for fast loading on desktop and mobile.
-- Full-head masks: Anubis Jackal Mask (`Lv.85`), Kitsune Fox Mask (`Lv.65`), Oni Demon Mask (`Lv.85`), Cyber Neon Visor (`Lv.50`), Brass Diving Helmet (`Lv.40`).
-- Custom suits and gowns: Royal Dragon Knight Armor (`Lv.90`), Galactic Astronaut Suit (`Lv.95`), Frost Queen Winter Gown (`Lv.80`), Celestial Starlight Gown (`Lv.80`), Ocean Mermaid Gown (`Lv.75`), Cyber Valkyrie Outfit (`Lv.55`).
-- Available through level unlocks in the shop and rare drops from Golden Fishboxes.
+**Male suits (14):**
+Classic Tuxedo, Master Angler Utility, Martial Arts Gi, Pro Football Kit, Shinobi Tactical Vest, Pirate Captain Coat, Basketball Jersey, Cyber Techwear, Samurai Haori, Pharaoh Royal Tunic, Arctic Winter Parka, Deep Sea Diver Suit, Galactic Astronaut Suit, Royal Dragon Knight Armor.
+
+**Female dresses and outfits (15):**
+Heart Sweetheart Dress, Bow Ruffle Dress, FISHAO Overall Dress, Tropical Hibiscus Dress, Cheerleader Tennis Set, Winter Sweater Dress, Sailor Scout Uniform, Pirate Maiden Outfit, Sakura Kimono, Gothic Lolita Dress, Crop Hoodie & Joggers, Ocean Mermaid Gown, Celestial Starlight Gown, Cyber Valkyrie Outfit, Frost Queen Winter Gown.
+
+**Shirts, jackets and tops (6):**
+Varsity Letterman Jacket, Hawaiian Beach Shirt, Summer Beach Tank, Cherry Ringer Tee, Floral Hawaiian Top, Summer Beach Tank Top.
+
+**Skirts, shorts and joggers (3):**
+Pleated Tennis Skirt, Denim Shorts w/ Belt, Street Cargo Joggers.
+
+**Masks, helmets and hats (7):**
+Anubis Jackal Mask, Kitsune Fox Mask, Oni Demon Mask, Cyber Neon Visor, Brass Diving Helmet, Winter Knit Beanie, Bunny Ears Beanie.
+
+**Shoes (6):**
+Matching custom boots and sneakers for both male and female characters across 3 colorways each.
 
 ---
 
